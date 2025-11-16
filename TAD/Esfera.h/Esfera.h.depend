@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1757502374 source:c:\users\conta\onedrive\desktop\aula_10_09\esfera.h\esfera.cpp
+	<iostream>
+	<cmath>
+	"Esfera.h"
+
+1757502374 c:\users\conta\onedrive\desktop\aula_10_09\esfera.h\esfera.h
+
+1757503535 source:c:\users\conta\onedrive\desktop\aula_10_09\esfera.h\main.cpp
+	<iostream>
+	"Esfera.h"
+

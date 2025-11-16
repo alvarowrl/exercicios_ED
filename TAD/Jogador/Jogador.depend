@@ -1,0 +1,9 @@
+# depslib dependency file v1.0
+1757511140 source:c:\users\aluno\desktop\ed\jogador\main.cpp
+	<iostream>
+	<string.h>
+	"TADJogador.h"
+
+1757511269 c:\users\aluno\desktop\ed\jogador\tadjogador.h
+	<string>
+

@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1756259361 source:c:\users\Álvaro\downloads\ed\atividade13_08\5_20_08\main.cpp
+	<iostream>
+	<string.h>
+	<windows.h>
+

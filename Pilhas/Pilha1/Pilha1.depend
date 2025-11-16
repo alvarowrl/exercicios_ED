@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1758109264 source:c:\users\aluno\downloads\ed\ed\pilhas\pilha1\pilha.cpp
+	<iostream>
+	"Pilha.h"
+
+1758108574 c:\users\aluno\downloads\ed\ed\pilhas\pilha1\pilha.h
+	<iostream>
+
+1758109196 source:c:\users\aluno\downloads\ed\ed\pilhas\pilha1\main.cpp
+	<iostream>
+	"Pilha.h"
+

@@ -1,0 +1,20 @@
+# depslib dependency file v1.0
+1759325485 source:c:\users\aluno\downloads\ed\fila\filaestatica\filaestatica.cpp
+	<iostream>
+	"FilaEstatica.h"
+
+1759325500 c:\users\aluno\downloads\ed\fila\filaestatica\filaestatica.h
+	<iostream>
+
+1759879798 source:e:\ed\fila\filaestatica\main.cpp
+	<iostream>
+	"FilaEstatica.h"
+	<windows.h>
+
+1759879662 e:\ed\fila\filaestatica\filaestatica.h
+	<iostream>
+
+1759879776 source:e:\ed\fila\filaestatica\filaestatica.cpp
+	<iostream>
+	"FilaEstatica.h"
+

@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1758714901 source:c:\users\aluno\downloads\ed\ed\pilhas\pilhadinamica\pilhadinamica.cpp
+	<iostream>
+	"PilhaDinamica.h"
+	<stdlib.h>
+
+1758714940 c:\users\aluno\downloads\ed\ed\pilhas\pilhadinamica\pilhadinamica.h
+

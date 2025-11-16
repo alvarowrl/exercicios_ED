@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1759275676 source:c:\users\Álvaro\onedrive\Área de trabalho\ed\ed\ed\pilhas\pilhadinamicafunc\main.cpp
+	<iostream>
+	<windows.h>
+	"PilhaDinamicaFunc.h"
+
+1759276357 c:\users\Álvaro\onedrive\Área de trabalho\ed\ed\ed\pilhas\pilhadinamicafunc\pilhadinamicafunc.h
+
+1759275863 source:c:\users\Álvaro\onedrive\Área de trabalho\ed\ed\ed\pilhas\pilhadinamicafunc\pilhadinamicafunc.cpp
+	<iostream>
+	"PilhaDinamicaFunc.h"
+	<stdlib.h>
+

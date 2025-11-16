@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1758113808 source:c:\users\aluno\downloads\ed\ed\pilhas\pilhafuncionario\funcionario.cpp
+	"Funcionario.h"
+	<iostream>
+
+1758112111 c:\users\aluno\downloads\ed\ed\pilhas\pilhafuncionario\funcionario.h
+	<iostream>
+
+1758113919 source:c:\users\aluno\downloads\ed\ed\pilhas\pilhafuncionario\main.cpp
+	<iostream>
+	"Funcionario.h"
+

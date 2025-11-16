@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1760919418 source:e:\ed\fila\filadinamica\main.cpp
+	<iostream>
+	"FilaDinamica.h"
+	<windows.h>
+
+1760919536 e:\ed\fila\filadinamica\filadinamica.h
+
+1760919708 source:e:\ed\fila\filadinamica\filadinamica.cpp
+	<iostream>
+	<stdlib.h>
+	"FilaDinamica.h"
+
