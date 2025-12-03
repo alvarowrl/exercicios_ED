@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1764159359 source:d:\2025\estrutura de dados 1\aulas\turma b\lista dinamica\main.cpp
+	<iostream>
+	"listaDinamica.h"
+	<windows.h>
+
+1764159237 d:\2025\estrutura de dados 1\aulas\turma b\lista dinamica\listadinamica.h
+
